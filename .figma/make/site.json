@@ -1,0 +1,10 @@
+{
+  "description": "Explore trending videos, new releases, Mozambican artists, and African music categories in a premium streaming experience designed for music fans.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
